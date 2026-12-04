@@ -54,24 +54,24 @@ m4cm -n -r 192 -o web ex0.m4cm # 192 dpi PNG in the folder "web"
 
 The LaTeX template is looked up in the current folder, then next to the input;
 without one, a built-in template is used. Templates must contain a line with
-`%dpic_pstricks_output_here%`; see [Examples/default.ltx](Examples/default.ltx).
+`%dpic_pstricks_output_here%`; see [Examples/default.ltx](https://github.com/pjrandewijk/m4cmpy/blob/master/Examples/default.ltx).
 
 ## Repository
 
 | Folder | Contents |
 |---|---|
-| [src/m4cmpy](src/m4cmpy) | the `m4cm` command |
-| [tests](tests) | unit, toolchain and end-to-end tests: `python -m unittest discover -s tests -v` |
-| [Examples](Examples) | example `.m4cm` files and template |
-| [Sansserif Math LaTeX Style Files](Sansserif%20Math%20LaTeX%20Style%20Files) | `sansserifmath.sty`, used by the example template |
-| [Syntax Highlighting](Syntax%20Highlighting) | VS Code (`.vsix`), Notepad++, Kate and Programmer's Notepad definitions |
-| [Additional Scripts](Additional%20Scripts) | animation helper, and `m4cm_defines.py`, which regenerates the syntax highlighting from a Circuit Macros release |
-| [legacy/m4cm.py](legacy/m4cm.py) | the classic script (version 3.3), which still uses m4, dpic and ImageMagick |
+| [src/m4cmpy](https://github.com/pjrandewijk/m4cmpy/tree/master/src/m4cmpy) | the `m4cm` command |
+| [tests](https://github.com/pjrandewijk/m4cmpy/tree/master/tests) | unit, toolchain and end-to-end tests: `python -m unittest discover -s tests -v` |
+| [Examples](https://github.com/pjrandewijk/m4cmpy/tree/master/Examples) | example `.m4cm` files and template |
+| [Sansserif Math LaTeX Style Files](https://github.com/pjrandewijk/m4cmpy/tree/master/Sansserif%20Math%20LaTeX%20Style%20Files) | `sansserifmath.sty`, used by the example template |
+| [Syntax Highlighting](https://github.com/pjrandewijk/m4cmpy/tree/master/Syntax%20Highlighting) | VS Code (`.vsix`), Notepad++, Kate and Programmer's Notepad definitions |
+| [Additional Scripts](https://github.com/pjrandewijk/m4cmpy/tree/master/Additional%20Scripts) | animation helper, and `m4cm_defines.py`, which regenerates the syntax highlighting from a Circuit Macros release |
+| [legacy/m4cm.py](https://github.com/pjrandewijk/m4cmpy/blob/master/legacy/m4cm.py) | the classic script (version 3.3), which still uses m4, dpic and ImageMagick |
 
 CI runs the tests on Windows, macOS and Linux against the latest pym4 and
 pppic, and builds the example with TeX Live (the figures are kept as a build artifact).
 
 ## Licence
 
-GPL-3.0-or-later; see [LICENSE](LICENSE). Circuit Macros and dpic are by
+GPL-3.0-or-later; see [LICENSE](https://github.com/pjrandewijk/m4cmpy/blob/master/LICENSE). Circuit Macros and dpic are by
 J. D. Aplevich.
